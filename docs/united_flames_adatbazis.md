@@ -54,7 +54,8 @@ Az adatbázis tervezése során a **Harmadik Normálforma (3NF)** elérésére t
 
 A fizikai megvalósítást az alábbi adatbázis-séma ábrázolja:
 
-![The United Flame ERD](image_6.png)
+<img width="734" height="701" alt="image" src="https://github.com/user-attachments/assets/4503b7d9-9afb-4fbe-a6cb-7f10e1d9efc0" />
+
 
 ### Táblák és kényszerek részletesen:
 
@@ -97,8 +98,3 @@ A fizikai megvalósítást az alábbi adatbázis-séma ábrázolja:
 - *Összetett Elsődleges Kulcs (PK):* (`TEAM_ID`, `USER_ID`)
 
 ---
-
-## 5. Hivatkozás a sémadefinícióra
-
-Az adatbázis létrehozásához szükséges teljes és végleges DDL SQL szkript a projekt gyökérkönyvtárában található meg:  
-👉 **[database/schema.sql](../database/schema.sql)**
